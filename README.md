@@ -8,21 +8,21 @@ Repositório com a resolução de uma lista prática de **10 exercícios de Kotl
 
 | Arquivo | Descrição |
 |---|---|
-| `Questao01_InversaoVetor.kt` | 
-| `Questao02_BuscaInterrupcao.kt` | 
-| `Questao03_MediaTemperaturas.kt` | 
-| `Questao04_FiltragemParesStep.kt` | 
-| `Questao05_ListagemComIndices.kt` | 
+| `Questao01_InversaoVetor.kt` | Inverte os elementos de um vetor usando `while`, sem criar outro vetor. |
+| `Questao02_BuscaInterrupcao.kt` | Procura um código em um array e utiliza `break` ao encontrá-lo. |
+| `Questao03_MediaTemperaturas.kt` | Calcula a média semanal e mostra os dias com temperatura acima dela. |
+| `Questao04_FiltragemParesStep.kt` | Percorre índices pares com `step 2` e soma os valores correspondentes. |
+| `Questao05_ListagemComIndices.kt` | Exibe tarefas com numeração usando `withIndex()`. |
 
 ### 2. Matrizes — arrays bidimensionais
 
 | Arquivo | Descrição |
 |---|---|
-| `Questao06_SomaPorLinhas.kt` | 
-| `Questao07_MatrizTransposta.kt` | 
-| `Questao08_SomaDiagonalPrincipal.kt` | 
-| `Questao09_SomaPositivosContinue.kt` | 
-| `Questao10_BoletimAlunos.kt` | 
+| `Questao06_SomaPorLinhas.kt` | Calcula separadamente a soma dos elementos de cada linha de uma matriz 3x4. |
+| `Questao07_MatrizTransposta.kt` | Cria a transposta de uma matriz 2x3, resultando em uma matriz 3x2. |
+| `Questao08_SomaDiagonalPrincipal.kt` | Exibe uma matriz 4x4 e soma os elementos da diagonal principal. |
+| `Questao09_SomaPositivosContinue.kt` | Percorre uma matriz, ignora zeros com `continue` e soma os valores positivos. |
+| `Questao10_BoletimAlunos.kt` | Calcula as médias de três alunos, verifica aprovação e calcula a média geral da turma. |
 
 ## ▶️ Como executar no IntelliJ IDEA
 
